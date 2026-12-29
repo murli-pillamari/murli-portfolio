@@ -73,7 +73,7 @@ export default function Home() {
 
         <div className="mt-8 space-y-1 text-base leading-8 text-text-secondary sm:text-lg sm:leading-9">
           <p>
-            Senior Full Stack Engineer based in Vapi, Gujarat, India, with 4.5+
+            Senior Full Stack Engineer based in Gujarat, India, with 5+
             years of production experience.
           </p>
           <p>

@@ -1,3 +1,8 @@
+// TODO: Re-enable /uses page later
+
+import { redirect } from "next/navigation";
+
+/*
 import SquiggleDivider from "@/components/SquiggleDivider";
 
 type Item = {
@@ -83,4 +88,9 @@ export default function UsesPage() {
       </div>
     </div>
   );
+}
+*/
+
+export default function UsesPage() {
+  redirect("/");
 }

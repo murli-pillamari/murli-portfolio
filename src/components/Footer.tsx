@@ -25,12 +25,14 @@ export default function Footer() {
         </p>
 
         <div className="flex items-center gap-5">
+          {/*
           <Link
             href="/uses"
             className="transition-colors hover:text-text-primary"
           >
             Uses
           </Link>
+          */}
           <Link
             href="/resume#skills"
             className="transition-colors hover:text-text-primary"
