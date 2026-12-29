@@ -1,5 +1,9 @@
-import { Sun } from "lucide-react";
+"use client";
+
+import { Moon, Sun } from "lucide-react";
 import Link from "next/link";
+import { useEffect, useState } from "react";
+import { useTheme } from "@/context/ThemeContext";
 
 function GitHubIcon({ className }: { className?: string }) {
   return (
@@ -15,6 +19,11 @@ function GitHubIcon({ className }: { className?: string }) {
 }
 
 export default function Navbar() {
+  const { theme, toggleTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => setMounted(true), []);
+
   return (
     <header className="border-b border-border/70">
       <nav
@@ -62,13 +71,23 @@ export default function Navbar() {
             >
               <GitHubIcon className="h-4 w-4" />
             </a>
-            <span
-              aria-label="Dark theme"
-              title="Dark theme"
-              className="ml-1 text-accent"
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label="Toggle theme"
+              title="Toggle theme"
+              className="ml-1 inline-flex h-6 w-6 items-center justify-center text-accent transition-colors hover:text-text-primary cursor-pointer"
             >
-              <Sun className="h-4 w-4" />
-            </span>
+              {mounted ? (
+                theme === "dark" ? (
+                  <Sun aria-hidden="true" className="h-4 w-4" />
+                ) : (
+                  <Moon aria-hidden="true" className="h-4 w-4" />
+                )
+              ) : (
+                <span aria-hidden="true" className="h-4 w-4" />
+              )}
+            </button>
           </div>
         </div>
       </nav>

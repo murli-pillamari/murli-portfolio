@@ -17,7 +17,7 @@ export default function SquiggleDivider({
     >
       <path
         d="M1 6 C8 1 15 11 22 6 S36 1 43 6 S57 11 64 6 S78 1 85 6 S94 11 99 6"
-        stroke="#F59E0B"
+        stroke="var(--accent)"
         strokeWidth="3"
         strokeLinecap="round"
       />
