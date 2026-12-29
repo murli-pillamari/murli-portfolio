@@ -1,5 +1,6 @@
 import { Heart } from "lucide-react";
 import Link from "next/link";
+import CurrentYear from "./CurrentYear";
 
 function GitHubIcon({ className }: { className?: string }) {
   return (
@@ -19,7 +20,7 @@ export default function Footer() {
     <footer className="border-t border-border">
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center justify-between gap-5 px-6 py-8 text-xs text-text-muted sm:flex-row sm:px-8">
         <p className="flex items-center gap-1.5">
-          © 2026 Built with
+          © <CurrentYear /> Built with
           <Heart aria-hidden="true" className="h-3.5 w-3.5 text-accent" />
           by Murli Pillamari
         </p>
