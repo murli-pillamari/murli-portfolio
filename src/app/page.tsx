@@ -14,7 +14,7 @@ function GitHubIcon({ className }: { className?: string }) {
   );
 }
 
-function XIcon({ className }: { className?: string }) {
+function ProjectsIcon({ className }: { className?: string }) {
   return (
     <svg
       aria-hidden="true"
@@ -22,7 +22,7 @@ function XIcon({ className }: { className?: string }) {
       className={className}
       fill="currentColor"
     >
-      <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932L18.901 1.153Zm-1.291 19.5h2.039L6.486 3.24H4.298l13.312 17.413Z" />
+      <path d="M3 5.5h7l2 2h9v11.5H3V5.5Zm2 2v9.5h14V9.5h-7.17l-2-2H5Z" />
     </svg>
   );
 }
@@ -48,18 +48,18 @@ const socialLinks = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/murli-pillamari/",
     icon: LinkedInIcon,
   },
   {
-    label: "X / Twitter",
-    href: "https://x.com/",
-    icon: XIcon,
+    label: "Email",
+    href: "mailto:murlipillamari6@gmail.com",
+    icon: Mail,
   },
   {
-    label: "Email",
-    href: "mailto:hello@example.com",
-    icon: Mail,
+    label: "View Projects",
+    href: "/projects",
+    icon: ProjectsIcon,
   },
 ];
 
@@ -73,29 +73,17 @@ export default function Home() {
 
         <div className="mt-8 space-y-1 text-base leading-8 text-text-secondary sm:text-lg sm:leading-9">
           <p>
-            A full-stack software engineer based in Vapi, Gujarat, India.
+            Senior Full Stack Engineer based in Vapi, Gujarat, India, with 4.5+
+            years of production experience.
           </p>
           <p>
-            I specialize in building scalable web apps using{" "}
-            <span className="underline decoration-text-muted underline-offset-4">
-              React
-            </span>
-            ,{" "}
-            <span className="underline decoration-text-muted underline-offset-4">
-              Next.js
-            </span>{" "}
-            &amp;{" "}
-            <span className="underline decoration-text-muted underline-offset-4">
-              Node.js
-            </span>
-            .
+            Specializing in React.js, Next.js, TypeScript, Node.js, Express.js,
+            PostgreSQL, MongoDB, GraphQL, and AWS.
           </p>
           <p>
-            Previously engineered ESG &amp; AI platforms at{" "}
-            <span className="underline decoration-text-muted underline-offset-4">
-              Powerweave Software
-            </span>
-            .
+            Most recently worked at Powerweave Software, building scalable SaaS
+            applications, sustainability reporting platforms, and AI-powered
+            features.
           </p>
         </div>
 
@@ -109,8 +97,10 @@ export default function Home() {
             <a
               key={label}
               href={href}
-              target={href.startsWith("mailto:") ? undefined : "_blank"}
-              rel={href.startsWith("mailto:") ? undefined : "noreferrer"}
+              target={
+                href.startsWith("http") ? "_blank" : undefined
+              }
+              rel={href.startsWith("http") ? "noreferrer" : undefined}
               className="flex items-center gap-2 text-sm text-text-secondary transition-colors hover:text-accent"
             >
               <Icon aria-hidden="true" className="h-4 w-4" />
@@ -125,11 +115,10 @@ export default function Home() {
         <p className="text-sm leading-7 text-text-secondary sm:text-base">
           You can reach me out anytime at{" "}
           <a
-            // Replace this placeholder address with your real email address.
-            href="mailto:hello@example.com"
+            href="mailto:murlipillamari6@gmail.com"
             className="font-bold text-text-primary underline decoration-accent decoration-2 underline-offset-4"
           >
-            hello@example.com
+            murlipillamari6@gmail.com
           </a>
         </p>
       </section>

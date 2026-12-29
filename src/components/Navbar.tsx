@@ -1,19 +1,6 @@
 import { Sun } from "lucide-react";
 import Link from "next/link";
 
-function XIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 24 24"
-      className={className}
-      fill="currentColor"
-    >
-      <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932L18.901 1.153Zm-1.291 19.5h2.039L6.486 3.24H4.298l13.312 17.413Z" />
-    </svg>
-  );
-}
-
 function GitHubIcon({ className }: { className?: string }) {
   return (
     <svg
@@ -46,6 +33,12 @@ export default function Navbar() {
         <div className="flex items-center gap-5 sm:gap-7">
           <div className="hidden items-center gap-6 text-xs font-medium tracking-[0.18em] sm:flex">
             <Link
+              href="/projects"
+              className="text-text-secondary transition-colors hover:text-accent"
+            >
+              Projects
+            </Link>
+            <Link
               href="/resume"
               className="text-text-secondary transition-colors hover:text-accent"
             >
@@ -60,15 +53,6 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center gap-3 border-l border-border pl-5 text-text-muted">
-            <a
-              href="https://x.com/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="X / Twitter"
-              className="transition-colors hover:text-text-primary"
-            >
-              <XIcon className="h-3.5 w-3.5" />
-            </a>
             <a
               href="https://github.com/murli-pillamari"
               target="_blank"
